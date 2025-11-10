@@ -1,0 +1,13 @@
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.exe
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.dll.config
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.deps.json
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.runtimeconfig.json
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.dll
+D:\uni\code\vs\Patterns\Decorator\bin\Debug\net9.0\Decorator.pdb
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\Decorator.GeneratedMSBuildEditorConfig.editorconfig
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\Decorator.csproj.CoreCompileInputs.cache
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\Decorator.dll
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\refint\Decorator.dll
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\Decorator.pdb
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\Decorator.genruntimeconfig.cache
+D:\uni\code\vs\Patterns\Decorator\obj\Debug\net9.0\ref\Decorator.dll
